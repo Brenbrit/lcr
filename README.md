@@ -21,9 +21,9 @@ Brendan's [LCR](https://www.georgeandcompany.co/products/lcr-dice-game) simulato
 ```
 ### Get the best position for a given player count
 ```
-(lcr) ./best_position.py <num players>
+(lcr) ./best_position.sh <num players>
 ```
-- Note that the default player count is 100M. This takes ~45s on my Ryzen 7800X3D. You can change `NUM_GAMES` in the shell script if you'd like to change the game count.
+- Note that the default game count for `best_position.sh` is 100M. This takes ~45s on my decently fast modern computer. You can change `NUM_GAMES` in the shell script if you'd like to change the game count.
 
 ## Notes
 - Except for turn order, LCR is a pure-luck game. This means you should probably simulate many more games than I've shown in the examples above (I recomment at least 10 million).
