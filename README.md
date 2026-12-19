@@ -1,5 +1,5 @@
 # LCR
-Brendan's [LCR](https://www.georgeandcompany.co/products/lcr-dice-game) simulator and visualizer.
+Brooke's [LCR](https://www.georgeandcompany.co/products/lcr-dice-game) simulator and visualizer.
 
 ## Requirements
 - [uv](https://docs.astral.sh/uv/) (optional)
